@@ -124,12 +124,12 @@
 
 // %hd for short int (waise eske jgha hm %d hi q na use ker lenge)
 
-// #include<stdio.h>
-// int main(){
-//     short int a = 100;
-//     printf("%hd", a);   
-//     return 0;
-// }
+#include<stdio.h>
+int main(){
+    short int a = 100;
+    printf("%hd", a);   
+    return 0;
+}
 
 
 

@@ -147,14 +147,14 @@
 //     }
 // }
 
-// #include<stdio.h>
-// int main(){
-//     int i = 1;
-//     if(--i){       // first decrease the value which is zero(0), no output        
-//         printf("2");
-//         printf("%d",i);
-//     }
-// }
+#include<stdio.h>
+int main(){
+    int i = 1;
+    if(--i){       // first decrease the value which is zero(0), no output        
+        printf("2");
+        printf("%d",i);
+    }
+}
 
 
 

@@ -1,0 +1,32 @@
+// write a program of sum of natural number.
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("Enter any number: ");
+    scanf("%d", &n);
+
+    int sum = 0;
+    for(int i=1; i<=n; i++){
+        sum = sum + i;
+    }
+    printf("sum of %d natural number is: %d",n, sum);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
